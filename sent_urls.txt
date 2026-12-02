@@ -1,8 +1,3 @@
-2026-11-28T04:59:44.118333+00:00	https://www.semrush.com/blog/ai-citation-decay/
-2026-11-28T04:59:44.118333+00:00	https://ppchero.com/will-your-geo-holdout-test-give-you-an-answer-how-to-check-before-you-run-it/
-2026-11-28T04:59:44.118333+00:00	https://www.socialmediaexaminer.com/meta-ads-cost-optimization-short-form-video-production-and-industry-news/
-2026-11-28T04:59:44.118333+00:00	https://wordpress.org/news/2026/11/wordpress-7-2-release-candidate-3/
-2026-11-28T04:59:44.118333+00:00	https://martech.org/what-you-need-to-know-about-chatgpt-ads-vs-google-ads/
 2026-11-30T23:28:01.090279+00:00	https://www.semrush.com/blog/diy-seo/
 2026-11-30T23:28:01.090279+00:00	https://digiday.com/sponsored/why-ai-powered-marketing-needs-decision-intelligence/?utm_campaign=digidaydis&#038;utm_medium=rss&#038;utm_source=general-rss
 2026-11-30T23:28:01.090279+00:00	https://www.adweek.com/brand-marketing/lightspeed-ventures-retrofuturist-rebrand/
@@ -11,3 +6,7 @@
 2026-12-01T12:18:05.782302+00:00	https://www.semrush.com/blog/run-ads-on-chatgpt/
 2026-12-01T12:18:05.782302+00:00	https://www.semrush.com/blog/competitor-analysis-tools/
 2026-12-01T12:18:05.782302+00:00	https://www.socialmediaexaminer.com/reels-edits-tiktok-conversion-features-and-industry-news/
+2026-12-02T08:04:14.690498+00:00	https://martech.org/email-marketing-faces-a-reckoning-with-ai-in-2027/
+2026-12-02T08:04:14.690498+00:00	https://wordpress.org/news/2026/12/wordpress-7-2-release-candidate-4/
+2026-12-02T08:04:14.690498+00:00	https://digiday.com/media/google-expands-ai-search-click-data-to-publishers-globally/?utm_campaign=digidaydis&#038;utm_medium=rss&#038;utm_source=general-rss
+2026-12-02T08:04:14.690498+00:00	https://digiday.com/media-buying/why-ad-exchanges-are-making-room-for-bidders/?utm_campaign=digidaydis&#038;utm_medium=rss&#038;utm_source=general-rss
