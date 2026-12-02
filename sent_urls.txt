@@ -10,3 +10,6 @@
 2026-12-02T08:04:14.690498+00:00	https://wordpress.org/news/2026/12/wordpress-7-2-release-candidate-4/
 2026-12-02T08:04:14.690498+00:00	https://digiday.com/media/google-expands-ai-search-click-data-to-publishers-globally/?utm_campaign=digidaydis&#038;utm_medium=rss&#038;utm_source=general-rss
 2026-12-02T08:04:14.690498+00:00	https://digiday.com/media-buying/why-ad-exchanges-are-making-room-for-bidders/?utm_campaign=digidaydis&#038;utm_medium=rss&#038;utm_source=general-rss
+2026-12-02T18:32:44.439000+00:00	https://www.semrush.com/blog/semrush-vs-peec-ai/
+2026-12-02T18:32:44.439000+00:00	https://martech.org/4-soft-skills-critical-for-seos-in-2027/
+2026-12-02T18:32:44.439000+00:00	https://wptavern.com/podcast/244-jason-adams-on-how-wordpress-can-stay-relevant-during-the-rise-of-agents/
