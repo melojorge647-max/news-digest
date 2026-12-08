@@ -1,5 +1,3 @@
-2026-12-05T04:44:56.799721+00:00	https://www.semrush.com/blog/run-ads-on-chatgpt/
-2026-12-05T04:44:56.799721+00:00	https://www.socialmediaexaminer.com/reels-edits-tiktok-conversion-features-and-industry-news/
 2026-12-06T04:19:17.598784+00:00	https://www.semrush.com/blog/semrush-vs-peec-ai/
 2026-12-06T04:19:17.598784+00:00	https://wptavern.com/podcast/244-jason-adams-on-how-wordpress-can-stay-relevant-during-the-rise-of-agents/
 2026-12-06T04:19:17.598784+00:00	https://martech.org/4-soft-skills-critical-for-seos-in-2027/
@@ -12,3 +10,9 @@
 2026-12-07T23:52:56.129947+00:00	https://www.marketingbrew.com/stories/hunger-games-sunrise-on-the-reaping-marketing-strategy?utm_source=&amp;utm_medium=syndication&amp;utm_campaign=feed
 2026-12-08T08:37:56.765761+00:00	https://ppchero.com/google-ads-is-sourcing-your-video-content/
 2026-12-08T08:37:56.765761+00:00	https://digiday.com/media-buying/ad-tech-briefing-how-amazon-and-google-will-rewrite-the-rules-of-ad-impression-counting-in-2027/?utm_campaign=digidaydis&#038;utm_medium=rss&#038;utm_source=general-rss
+2026-12-08T21:58:13.584474+00:00	https://www.socialmediaexaminer.com/selling-on-tiktok-5-meta-ads-and-industry-news/
+2026-12-08T21:58:13.584474+00:00	https://martech.org/why-ai-overviews-can-surface-your-personal-information-and-how-to-stop-it/
+2026-12-08T21:58:13.584474+00:00	https://wordpress.org/news/2026/12/vince/
+2026-12-08T21:58:13.584474+00:00	https://www.adweek.com/tvnewser/week-of-nov-23-2026-cable-news-ratings/
+2026-12-08T21:58:13.584474+00:00	https://martech.org/why-acquisition-only-marketing-leaves-revenue-on-the-table/
+2026-12-08T21:58:13.584474+00:00	https://www.socialmediaexaminer.com/ai-for-seo-how-to-show-up-everywhere-your-customers-search/
