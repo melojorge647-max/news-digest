@@ -1,5 +1,3 @@
-2026-12-04T19:13:51.275900+00:00	https://www.adweek.com/tvnewser/friday-nov-27-2026-daily-cable-news-ratings/
-2026-12-04T19:13:51.275900+00:00	https://ppchero.com/google-ads-is-sourcing-your-video-content/
 2026-12-05T04:44:56.799721+00:00	https://www.semrush.com/blog/run-ads-on-chatgpt/
 2026-12-05T04:44:56.799721+00:00	https://www.socialmediaexaminer.com/reels-edits-tiktok-conversion-features-and-industry-news/
 2026-12-06T04:19:17.598784+00:00	https://www.semrush.com/blog/semrush-vs-peec-ai/
@@ -12,3 +10,5 @@
 2026-12-07T23:52:56.129947+00:00	https://digiday.com/media-buying/performance-ctv-is-bullshit-overheard-at-the-digiday-programmatic-marketing-summit/?utm_campaign=digidaydis&#038;utm_medium=rss&#038;utm_source=general-rss
 2026-12-07T23:52:56.129947+00:00	https://digiday.com/marketing/future-of-marketing-briefing-brands-are-using-christmas-to-pilot-microdramas/?utm_campaign=digidaydis&#038;utm_medium=rss&#038;utm_source=general-rss
 2026-12-07T23:52:56.129947+00:00	https://www.marketingbrew.com/stories/hunger-games-sunrise-on-the-reaping-marketing-strategy?utm_source=&amp;utm_medium=syndication&amp;utm_campaign=feed
+2026-12-08T08:37:56.765761+00:00	https://ppchero.com/google-ads-is-sourcing-your-video-content/
+2026-12-08T08:37:56.765761+00:00	https://digiday.com/media-buying/ad-tech-briefing-how-amazon-and-google-will-rewrite-the-rules-of-ad-impression-counting-in-2027/?utm_campaign=digidaydis&#038;utm_medium=rss&#038;utm_source=general-rss
