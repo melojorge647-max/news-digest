@@ -1,9 +1,3 @@
-2026-12-07T23:52:56.129947+00:00	https://ppchero.com/paid-media-trends-and-predictions-for-2027/
-2026-12-07T23:52:56.129947+00:00	https://digiday.com/media-buying/media-buying-briefing-social-and-search-are-set-to-rise-in-2027-even-as-global-ad-spending-cools/?utm_campaign=digidaydis&#038;utm_medium=rss&#038;utm_source=general-rss
-2026-12-07T23:52:56.129947+00:00	https://www.semrush.com/blog/google-search-console-reports-ai-search-clicks/
-2026-12-07T23:52:56.129947+00:00	https://digiday.com/media-buying/performance-ctv-is-bullshit-overheard-at-the-digiday-programmatic-marketing-summit/?utm_campaign=digidaydis&#038;utm_medium=rss&#038;utm_source=general-rss
-2026-12-07T23:52:56.129947+00:00	https://digiday.com/marketing/future-of-marketing-briefing-brands-are-using-christmas-to-pilot-microdramas/?utm_campaign=digidaydis&#038;utm_medium=rss&#038;utm_source=general-rss
-2026-12-07T23:52:56.129947+00:00	https://www.marketingbrew.com/stories/hunger-games-sunrise-on-the-reaping-marketing-strategy?utm_source=&amp;utm_medium=syndication&amp;utm_campaign=feed
 2026-12-08T08:37:56.765761+00:00	https://ppchero.com/google-ads-is-sourcing-your-video-content/
 2026-12-08T08:37:56.765761+00:00	https://digiday.com/media-buying/ad-tech-briefing-how-amazon-and-google-will-rewrite-the-rules-of-ad-impression-counting-in-2027/?utm_campaign=digidaydis&#038;utm_medium=rss&#038;utm_source=general-rss
 2026-12-08T21:58:13.584474+00:00	https://www.socialmediaexaminer.com/selling-on-tiktok-5-meta-ads-and-industry-news/
@@ -22,3 +16,4 @@
 2026-12-11T03:37:19.133387+00:00	https://www.sterlingsky.ca/what-to-know-about-chatgpt-business-profiles/
 2026-12-11T03:37:19.133387+00:00	https://www.adweek.com/commerce/shoppers-can-now-buy-directly-within-youtube-ads/
 2026-12-11T03:37:19.133387+00:00	https://www.adweek.com/media/disney-names-rams-exec-jennifer-prince-to-new-commercial-partnerships-role/
+2026-12-11T12:20:34.363657+00:00	https://ppchero.com/paid-media-trends-and-predictions-for-2027/
