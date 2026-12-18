@@ -1,9 +1,3 @@
-2026-12-15T07:45:24.034295+00:00	https://www.adweek.com/tvnewser/wednesday-dec-9-2026-daily-cable-news-ratings/
-2026-12-15T07:45:24.034295+00:00	https://www.semrush.com/blog/enterprise-seo-audit-with-semrush/
-2026-12-15T07:45:24.034295+00:00	https://digiday.com/podcasts/why-zoom-is-betting-creator-partnerships-can-lift-its-standing-in-ai-search/?utm_campaign=digidaydis&#038;utm_medium=rss&#038;utm_source=general-rss
-2026-12-15T07:45:24.034295+00:00	https://www.sterlingsky.ca/google-search-ads-image-asset-test/
-2026-12-15T07:45:24.034295+00:00	https://www.adweek.com/tvnewser/week-of-nov-30-2026-cable-news-ratings/
-2026-12-15T07:45:24.034295+00:00	https://www.wordstream.com/blog/2026-google-search-changes
 2026-12-15T17:03:47.094436+00:00	https://www.socialmediaexaminer.com/content-strategy-tip-instagram-formats-for-2027-and-industry-news/
 2026-12-15T17:03:47.094436+00:00	https://www.semrush.com/blog/measure-content-change-ai-visibility/
 2026-12-15T17:03:47.094436+00:00	https://wordpress.org/news/2026/12/wc-india-coming-to-ahmedabad/
@@ -21,3 +15,6 @@
 2026-12-18T02:46:37.187909+00:00	https://www.adweek.com/tvnewser/week-of-dec-7-2026-cable-news-ratings/
 2026-12-18T02:46:37.187909+00:00	https://www.nearmedia.co/local-services-ads-move-to-performance-max-what-you-lose-and-what-to-fix-first-near-memo-ep-287/
 2026-12-18T02:46:37.187909+00:00	https://wordpress.org/news/2026/12/wp-browser-extension-firefox/
+2026-12-18T16:22:07.908278+00:00	https://sproutsocial.com/insights/executive-summary-social-media-report/
+2026-12-18T16:22:07.908278+00:00	https://www.adweek.com/brand-marketing/6-big-brand-ai-hires-from-2026-elf-target-yum-more/
+2026-12-18T16:22:07.908278+00:00	https://www.sterlingsky.ca/google-search-ads-image-asset-test/
