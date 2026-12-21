@@ -1,13 +1,3 @@
-2026-12-16T19:57:23.688883+00:00	https://www.adweek.com/media/seo-geo-aeo-oh-my-a-marketers-decoder/
-2026-12-16T19:57:23.688883+00:00	https://ppchero.com/are-your-google-ads-campaigns-chasing-the-wrong-conversions/
-2026-12-16T19:57:23.688883+00:00	https://wptavern.com/podcast/246-jake-goldman-on-navigating-wordpress-market-share-shifts-and-the-future-of-content-management/
-2026-12-16T19:57:23.688883+00:00	https://www.sterlingsky.ca/google-business-profile-agency-dashboard/
-2026-12-16T19:57:23.688883+00:00	https://wordpress.org/news/2026/12/wp-ski-club-collection/
-2026-12-17T16:42:25.078187+00:00	https://www.semrush.com/blog/best-ai-seo-tools/
-2026-12-17T16:42:25.078187+00:00	https://www.socialmediaexaminer.com/how-to-develop-a-signature-instagram-reels-style-that-gets-shared/
-2026-12-17T16:42:25.078187+00:00	https://www.semrush.com/blog/create-ai-seo-search-marketing-report/
-2026-12-17T16:42:25.078187+00:00	https://www.marketingbrew.com/stories/the-body-netflix-marketing-campaign-nostalgia-music?utm_source=&amp;utm_medium=syndication&amp;utm_campaign=feed
-2026-12-17T16:42:25.078187+00:00	https://www.marketingbrew.com/stories/abercrombie-and-fitch-off-campus-couple-holiday-campaign?utm_source=&amp;utm_medium=syndication&amp;utm_campaign=feed
 2026-12-18T02:46:37.187909+00:00	https://www.adweek.com/convergent-tv/youtubes-co-viewing-change-makes-its-cpms-look-cheaper/
 2026-12-18T02:46:37.187909+00:00	https://www.adweek.com/tvnewser/week-of-dec-7-2026-cable-news-ratings/
 2026-12-18T02:46:37.187909+00:00	https://www.nearmedia.co/local-services-ads-move-to-performance-max-what-you-lose-and-what-to-fix-first-near-memo-ep-287/
@@ -18,3 +8,6 @@
 2026-12-19T02:43:07.857827+00:00	https://www.socialmediaexaminer.com/content-strategy-tip-instagram-formats-for-2027-and-industry-news/
 2026-12-19T02:43:07.857827+00:00	https://www.adweek.com/commerce/harry-potters-hedwig-flies-across-ubers-map-in-a-new-ad-feature/
 2026-12-19T02:43:07.857827+00:00	https://wordpress.org/news/2026/12/wc-india-coming-to-ahmedabad/
+2026-12-21T02:43:05.141791+00:00	https://www.socialmediaexaminer.com/how-to-develop-a-signature-instagram-reels-style-that-gets-shared/
+2026-12-21T02:43:05.141791+00:00	https://www.semrush.com/blog/best-ai-seo-tools/
+2026-12-21T02:43:05.141791+00:00	https://www.semrush.com/blog/create-ai-seo-search-marketing-report/
