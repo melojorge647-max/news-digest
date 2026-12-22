@@ -1,6 +1,3 @@
-2026-12-18T16:22:07.908278+00:00	https://sproutsocial.com/insights/executive-summary-social-media-report/
-2026-12-18T16:22:07.908278+00:00	https://www.adweek.com/brand-marketing/6-big-brand-ai-hires-from-2026-elf-target-yum-more/
-2026-12-18T16:22:07.908278+00:00	https://www.sterlingsky.ca/google-search-ads-image-asset-test/
 2026-12-19T02:43:07.857827+00:00	https://www.socialmediaexaminer.com/content-strategy-tip-instagram-formats-for-2027-and-industry-news/
 2026-12-19T02:43:07.857827+00:00	https://www.adweek.com/commerce/harry-potters-hedwig-flies-across-ubers-map-in-a-new-ad-feature/
 2026-12-19T02:43:07.857827+00:00	https://wordpress.org/news/2026/12/wc-india-coming-to-ahmedabad/
@@ -12,3 +9,4 @@
 2026-12-21T19:51:26.836932+00:00	https://digiday.com/media/the-youtube-view-count-change-is-yet-another-reminder-to-ditch-vanity-metrics/?utm_campaign=digidaydis&#038;utm_medium=rss&#038;utm_source=general-rss
 2026-12-21T19:51:26.836932+00:00	https://www.adweek.com/convergent-tv/fifa-world-cup-2026-helps-telemundo-become-no1-spanish-language-network/
 2026-12-21T19:51:26.836932+00:00	https://martech.org/how-to-prepare-your-stack-before-deploying-agentic-ai/
+2026-12-22T04:19:24.703722+00:00	https://www.sterlingsky.ca/near-me-optimization/
