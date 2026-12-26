@@ -1,14 +1,7 @@
-2026-12-21T19:51:26.836932+00:00	https://www.wordstream.com/blog/increase-traffic-to-your-website
-2026-12-21T19:51:26.836932+00:00	https://www.semrush.com/blog/find-top-ai-cited-sources-in-your-market-sources-overview/
-2026-12-21T19:51:26.836932+00:00	https://digiday.com/media/the-youtube-view-count-change-is-yet-another-reminder-to-ditch-vanity-metrics/?utm_campaign=digidaydis&#038;utm_medium=rss&#038;utm_source=general-rss
-2026-12-21T19:51:26.836932+00:00	https://www.adweek.com/convergent-tv/fifa-world-cup-2026-helps-telemundo-become-no1-spanish-language-network/
-2026-12-21T19:51:26.836932+00:00	https://martech.org/how-to-prepare-your-stack-before-deploying-agentic-ai/
-2026-12-22T04:19:24.703722+00:00	https://www.sterlingsky.ca/near-me-optimization/
-2026-12-22T17:35:49.989081+00:00	https://www.adweek.com/creativity/fetchs-microdrama-success-has-it-rethinking-big-ticket-ads/
-2026-12-22T17:35:49.989081+00:00	https://www.socialmediaexaminer.com/facebook-ads-instagram-content-strategy-and-industry-news/
-2026-12-22T17:35:49.989081+00:00	https://www.socialmediaexaminer.com/building-an-app-with-ai-in-2027-the-a-to-z-guide/
 2026-12-23T03:40:32.953862+00:00	https://www.sterlingsky.ca/google-maps-place-labels/
 2026-12-23T17:26:25.876310+00:00	https://www.semrush.com/blog/poisoned-serps/
 2026-12-23T17:26:25.876310+00:00	https://wptavern.com/podcast/247-jonathan-desrosiers-and-dave-winer-on-reclaiming-the-writers-web-wordpress-and-the-markdown-revolution/
 2026-12-23T17:26:25.876310+00:00	https://www.adweek.com/media/how-brands-bought-their-way-into-ai-answers-in-2026/
 2026-12-24T17:20:26.189540+00:00	https://www.socialmediaexaminer.com/meta-muse-comment-prompt-ai-quality-review-agents-and-industry-news/
+2026-12-26T03:24:56.689435+00:00	https://www.socialmediaexaminer.com/building-an-app-with-ai-in-2027-the-a-to-z-guide/
+2026-12-26T03:24:56.689435+00:00	https://www.socialmediaexaminer.com/facebook-ads-instagram-content-strategy-and-industry-news/
