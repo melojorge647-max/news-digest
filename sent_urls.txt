@@ -5,3 +5,5 @@
 2026-12-27T02:53:53.185605+00:00	https://wptavern.com/podcast/247-jonathan-desrosiers-and-dave-winer-on-reclaiming-the-writers-web-wordpress-and-the-markdown-revolution/
 2026-12-27T02:53:53.185605+00:00	https://www.semrush.com/blog/poisoned-serps/
 2026-12-28T03:23:30.814103+00:00	https://www.socialmediaexaminer.com/meta-muse-comment-prompt-ai-quality-review-agents-and-industry-news/
+2026-12-28T20:54:33.197551+00:00	https://www.semrush.com/blog/holiday-ecommerce-seo-for-ai-search/
+2026-12-28T20:54:33.197551+00:00	https://www.adweek.com/tvnewser/week-of-dec-14-2026-cable-news-ratings/
