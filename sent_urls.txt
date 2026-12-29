@@ -1,5 +1,3 @@
-2026-12-26T03:24:56.689435+00:00	https://www.socialmediaexaminer.com/building-an-app-with-ai-in-2027-the-a-to-z-guide/
-2026-12-26T03:24:56.689435+00:00	https://www.socialmediaexaminer.com/facebook-ads-instagram-content-strategy-and-industry-news/
 2026-12-26T16:29:17.038271+00:00	https://www.sterlingsky.ca/google-maps-place-labels/
 2026-12-27T02:53:53.185605+00:00	https://www.adweek.com/media/how-brands-bought-their-way-into-ai-answers-in-2026/
 2026-12-27T02:53:53.185605+00:00	https://wptavern.com/podcast/247-jonathan-desrosiers-and-dave-winer-on-reclaiming-the-writers-web-wordpress-and-the-markdown-revolution/
@@ -7,3 +5,9 @@
 2026-12-28T03:23:30.814103+00:00	https://www.socialmediaexaminer.com/meta-muse-comment-prompt-ai-quality-review-agents-and-industry-news/
 2026-12-28T20:54:33.197551+00:00	https://www.semrush.com/blog/holiday-ecommerce-seo-for-ai-search/
 2026-12-28T20:54:33.197551+00:00	https://www.adweek.com/tvnewser/week-of-dec-14-2026-cable-news-ratings/
+2026-12-29T18:08:18.186353+00:00	https://www.searchenginejournal.com/google-ads-guide-how-to-set-up-run-and-optimize-campaigns/568028/
+2026-12-29T18:08:18.186353+00:00	https://digiday.com/media/here-are-the-biggest-moments-in-ai-for-publishers-across-2026/?utm_campaign=digidaydis&#038;utm_medium=rss&#038;utm_source=general-rss
+2026-12-29T18:08:18.186353+00:00	https://www.searchenginejournal.com/i-fact-checked-6-think-with-google-articles/602296/
+2026-12-29T18:08:18.186353+00:00	https://www.searchenginejournal.com/ai-visibility-is-the-new-vanity-metric-how-to-prove-revenue-instead/601662/
+2026-12-29T18:08:18.186353+00:00	https://www.searchenginejournal.com/essential-wordpress-plugins-worth-installing-in-2027/599502/
+2026-12-29T18:08:18.186353+00:00	https://www.searchenginejournal.com/wordpress-ecosystem-in-2027-will-be-shaped-by-these-5-trends/603146/
