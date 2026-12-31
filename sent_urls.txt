@@ -10,3 +10,6 @@
 2026-12-30T03:46:07.867171+00:00	https://www.semrush.com/blog/seo-for-vibe-coded-websites/
 2026-12-30T17:46:53.853573+00:00	https://www.searchenginejournal.com/wordpress-vs-squarespace-7-key-differences-compared/601995/
 2026-12-30T17:46:53.853573+00:00	https://www.searchenginejournal.com/the-top-10-digital-marketing-trends-for-2027/601647/
+2026-12-31T03:54:54.663026+00:00	https://www.searchenginejournal.com/google-ads-expands-account-pausing-certification/603175/
+2026-12-31T03:54:54.663026+00:00	https://www.searchenginejournal.com/google-explains-two-factors-that-can-help-boost-seo/603222/
+2026-12-31T03:54:54.663026+00:00	https://www.searchenginejournal.com/catch-google-ads-automation-drift-before-it-wastes-your-budget/598638/
