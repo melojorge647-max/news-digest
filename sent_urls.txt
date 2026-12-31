@@ -1,4 +1,3 @@
-2026-12-28T03:23:30.814103+00:00	https://www.socialmediaexaminer.com/meta-muse-comment-prompt-ai-quality-review-agents-and-industry-news/
 2026-12-28T20:54:33.197551+00:00	https://www.semrush.com/blog/holiday-ecommerce-seo-for-ai-search/
 2026-12-28T20:54:33.197551+00:00	https://www.adweek.com/tvnewser/week-of-dec-14-2026-cable-news-ratings/
 2026-12-29T18:08:18.186353+00:00	https://www.searchenginejournal.com/google-ads-guide-how-to-set-up-run-and-optimize-campaigns/568028/
@@ -13,3 +12,8 @@
 2026-12-31T03:54:54.663026+00:00	https://www.searchenginejournal.com/google-ads-expands-account-pausing-certification/603175/
 2026-12-31T03:54:54.663026+00:00	https://www.searchenginejournal.com/google-explains-two-factors-that-can-help-boost-seo/603222/
 2026-12-31T03:54:54.663026+00:00	https://www.searchenginejournal.com/catch-google-ads-automation-drift-before-it-wastes-your-budget/598638/
+2026-12-31T17:57:45.267130+00:00	https://www.searchenginejournal.com/top-reads-of-2026-you-should-read-again/601842/
+2026-12-31T17:57:45.267130+00:00	https://www.searchenginejournal.com/top-google-ads-updates-of-2026-you-need-to-revisit-for-2027/602039/
+2026-12-31T17:57:45.267130+00:00	https://www.socialmediaexaminer.com/custom-ai-dashboards-build-and-launch-an-app-with-ai-and-industry-news/
+2026-12-31T17:57:45.267130+00:00	https://digiday.com/marketing/why-2026-was-the-year-of-branded-entertainment/?utm_campaign=digidaydis&#038;utm_medium=rss&#038;utm_source=general-rss
+2026-12-31T17:57:45.267130+00:00	https://www.socialmediaexaminer.com/how-to-sell-products-the-tiktok-way/
